@@ -12,3 +12,6 @@ This project improves and compares AI prompts.
 
 ## Author
 Vaishnavi Kote
+
+## Live Demo
+https://ai-prompt-optimization-kefyrvmlnrsavjxzmadsdf.streamlit.app
